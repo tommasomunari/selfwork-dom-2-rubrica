@@ -1,0 +1,69 @@
+body{
+    background-color: #70d6ff;
+    margin: 0px;
+    padding: 0px;
+    color: white;
+}
+
+.header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.title{
+    margin-top: 50px;
+}
+
+
+.sezione-input{
+    display: flex;
+    justify-content: center;
+}
+
+.in-1{
+    margin: 50px;
+}
+
+.sezione-principale{
+    display: flex;
+    justify-content: space-around;
+}
+
+
+.mostra-contatti{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 30%;
+    margin-top: 80px;
+}
+
+.btn-1{
+    border-radius: 20px;
+    height: 50px;
+    width: 150px;
+    cursor: pointer;
+    background-color: #ff70a6;
+    color: white;
+    margin-top: 20px;
+}
+
+.lista-contatti{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.contatto{
+    margin: 20px;
+    background-color: #ff70a6;
+    border-radius: 10px;
+    width: 50%;
+    height: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
